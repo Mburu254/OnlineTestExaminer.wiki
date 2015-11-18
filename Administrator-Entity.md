@@ -1,6 +1,6 @@
 # The administrator
 
-Administrator is an entity on its own. This entity represents the application administration. This includes the owners and any other party authorized to.
+Administrator is an entity on its own. This entity represents the application administration. This includes the owners and any other party authorized to manage the application.
 The administrator entity will have the below attributes:
 
 | Attribute  | Type   |
