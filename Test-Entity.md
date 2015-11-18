@@ -4,5 +4,5 @@ The test will be taken by several users as selected by the organization. An orga
 |-------------|--------|
 | Title       | String |
 | Q_number    | Integer|
-| Question    | String |
-| Answers     | String |
+| Date_created| Date   |
+| Expiry_date | Date   |
